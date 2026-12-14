@@ -18,6 +18,9 @@
 
 Подробности: [установка и удаление](docs/INSTALL.md), [состав релиза и проверка](docs/RELEASE.md). [English README](README.en.md).
 
+## Управление
+М - Развернуть/Свернуть карту
+
 ## Исходники и ограничения
 
 `src/Plugin.cs` — код мода; `src/RedLifeMap.png` — изображение карты; `src/RedLifeMap.csproj` — проект .NET 6. Пакеты BepInEx, Unity и игровые DLL в репозиторий и релиз мода не включены.
