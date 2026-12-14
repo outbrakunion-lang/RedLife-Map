@@ -15,4 +15,4 @@ Tested environment: Windows x64, Red Life on Unity 6000.3.23f1 (IL2CPP), BepInEx
 
 See [installation and removal](docs/INSTALL.md) and [release verification](docs/RELEASE.md). Source is in `src/`. The repository and mod release contain no BepInEx, Unity, or game DLLs.
 
-Earning-location coordinates may need updating after a game update. The map is based on a user-provided screenshot of the game world and is not an official map. Code is [MIT](LICENSE); see [asset rights](docs/ASSETS.md) and [third-party notices](docs/THIRD-PARTY.md).
+Earning-location coordinates may need updating after a game update. Code is [MIT](LICENSE); see [asset rights](docs/ASSETS.md) and [third-party notices](docs/THIRD-PARTY.md).
