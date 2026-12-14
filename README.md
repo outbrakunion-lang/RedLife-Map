@@ -7,7 +7,7 @@
 
 **[Скачать готовый мод 0.4.0](https://github.com/outbrakunion-lang/RedLife-Map/releases/download/v0.4.0/RedLifeMap-0.4.0.zip)**
 
-Проверенная среда: Windows x64, Red Life на Unity 6000.3.23f1 (IL2CPP), BepInEx 6.0.0-be.793. Версия мода: **0.4.0**. Мод не требует RedLife Loose Bolts.
+Проверенная среда: Windows x64, Red Life на Unity 6000.3.23f1 (IL2CPP), BepInEx 6.0.0-be.793. Версия мода: **0.4.0**.
 
 ## Установка
 
