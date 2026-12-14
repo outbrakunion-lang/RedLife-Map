@@ -2,6 +2,9 @@
 
 A persistent minimap and full map for **Red Life**. Press **M** for the full map with a player marker and marked work and earning locations. The map stays readable at night.
 
+![Full map with earning-location markers](docs/map-full.png)
+![Minimap near the house](docs/map-minimap.png)
+
 **[Download the ready-to-install mod 0.4.0](https://github.com/outbrakunion-lang/RedLife-Map/releases/download/v0.4.0/RedLifeMap-0.4.0.zip)**
 
 Tested environment: Windows x64, Red Life on Unity 6000.3.23f1 (IL2CPP), BepInEx 6.0.0-be.793. Mod version: **0.4.0**. This mod does not require RedLife Loose Bolts.
